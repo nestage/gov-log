@@ -1,0 +1,7 @@
+{
+  "version": "1.0",
+  "build": 21,
+  "notes": "In-app update prompt on launch, Bluetooth/CarPlay trip auto-start, and analog odometer launch animation.",
+  "testflightURL": "itms-beta://",
+  "appStoreURL": ""
+}
