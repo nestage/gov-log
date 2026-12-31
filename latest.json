@@ -1,7 +1,7 @@
 {
   "version": "1.0",
-  "build": 21,
-  "notes": "In-app update prompt on launch, Bluetooth/CarPlay trip auto-start, and analog odometer launch animation.",
+  "build": 22,
+  "notes": "Separate Save & Keep in Progress and Save & End Drive buttons so GPS keeps tracking mid-trip, GPS prompt on car Start Trip, approximate distance to pinned favorites, and favorite pin editing.",
   "testflightURL": "itms-beta://",
   "appStoreURL": ""
 }
