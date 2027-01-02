@@ -1,7 +1,7 @@
 {
   "version": "1.0",
-  "build": 23,
-  "notes": "Keep GPS running when locked (Always-location prompt); Lock Screen and Dynamic Island Live Activity with an End Drive button; asks whether to end the trip when CarPlay or Bluetooth disconnects; arrival prompt at pinned favorites; removed Enter Coordinates from favorite pins.",
+  "build": 24,
+  "notes": "GOV Log title screen stays up a second longer; deleting a receipt now also removes its photo from iCloud; new Delete Trips & Receipts option by month and vehicle in Backup & Restore.",
   "testflightURL": "itms-beta://",
   "appStoreURL": ""
 }
