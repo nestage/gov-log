@@ -1,7 +1,7 @@
 {
   "version": "1.0",
-  "build": 22,
-  "notes": "Separate Save & Keep in Progress and Save & End Drive buttons so GPS keeps tracking mid-trip, GPS prompt on car Start Trip, approximate distance to pinned favorites, and favorite pin editing.",
+  "build": 23,
+  "notes": "Keep GPS running when locked (Always-location prompt); Lock Screen and Dynamic Island Live Activity with an End Drive button; asks whether to end the trip when CarPlay or Bluetooth disconnects; arrival prompt at pinned favorites; removed Enter Coordinates from favorite pins.",
   "testflightURL": "itms-beta://",
   "appStoreURL": ""
 }
